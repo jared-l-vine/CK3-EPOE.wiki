@@ -92,6 +92,24 @@ A big complicated system I'd really like to implement, probably way too difficul
 
 Short version is a custom UI panel that has a few tabs with a few different types of charms the player can learn, with their number of choices largely driven by their Essence. Some are passive and permanently active, granting ongoing modifiers once enabled. Others can be turned on by spending a mote, and remain on for some period of time.
 
+**Ox-Body Technique**: Permanent, grants health boost.
+
+**Presence Excellency**: -1 mote, +X Diplomacy for one year.
+
+**Bureaucracy Excellency**: -1 mote, +X Stewardship for one year.
+
+**Socialize Excellency**: -1 mote, +X Intrigue for one year.
+
+**War Excellency**: -1 mote, +X Martial for one year.
+
+**Lore Excellency**: -1 mote, +X Learning for one year.
+
+**Melee Excellency**: -1 mote, +X Prowess for one year.
+
+**Integrity Excellency**: -1 mote, +X hostile scheme resistance for one year.
+
+**Guarded Mind Meditation**: -1 mote, -X stress instantly, -X% stress gain for one year.
+
 ## Events/Interactions/Decisions
 
 Enable 'enough of this' option for things like duels, where you can spend a mote to more or less automatically succeed in a duel against mortals.
