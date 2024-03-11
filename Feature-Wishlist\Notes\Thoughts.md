@@ -42,6 +42,24 @@ Big action item: Get Dynastic names to appear first. Gonna generally need to mak
 
 Needs further breakdown so the Realm isn't culturally homogeneous. EX3 - The Realm suggests a hybrid culture on the western end of the Blessed Isle between the main Realm culture and immigrants from the West.
 
+# Religion
+
+## Immaculate
+
+Not really sure how to structure this. I'm inclined to say that 'Immaculate' is the family, with 'Immaculate Philosophy', 'Immaculate Faith', and 'Pure Way of Prasad' being root religions. Unclear what individual faiths would be within those religions.
+
+Some potential individual faiths are the Cult of Hesiesh Unconquered and the Cult of the Empress
+
+## Threshold Cults
+
+Lots of possibilities here, broadly broken up into root religions based on direction. From there, individual faiths follow individual gods or groups within Creation. One major example might be the 'Northern Cults' religion having the 'Haslanti Ennead' as a faith.
+
+Threshold Cults are henotheistic and should be largely tolerant of one another.
+
+## Oblivion
+
+For the hypothetical future that involves deathlords, deathknights, and their followers. Evil to all non-Oblivion faiths, hostile to each other.
+
 # Exaltation
 
 Exaltation is, at its core, a set of traits that characters can acquire. For now, focus on Dragon-Blooded.
@@ -77,6 +95,16 @@ Short version is a custom UI panel that has a few tabs with a few different type
 ## Events/Interactions/Decisions
 
 Enable 'enough of this' option for things like duels, where you can spend a mote to more or less automatically succeed in a duel against mortals.
+
+# Activities
+
+## The Wyld Hunt
+
+Available to Shogunate-heritage characters or characters whose liege is Shogunate-heritage (to enable it for characters within a satrapy). An activity, just like regular hunting, with its own Shikari trait that gains XP as you participate. The basic, safe version is about rooting out mortal heretics, improving county control or conversion to an Immaculate religion, stuff like that. Hunting a demon or other creature of darkness is also a 'basic' option.
+
+Hunting a proper Exalted anathema requires the equivalent of a 'Legendary Sighting' modifier like with the regular hunting activity. High risk, high reward, results in prestige and claiming artifacts and such.
+
+If Solars are implemented, the Wyld Hunt becomes a casus belli against landed Solars.
 
 # Artifacts
 
