@@ -6,6 +6,14 @@ Implement the rest of the map of Creation, one direction at a time. Requires pro
 
 Yushan/the Wyld/the Underworld/Malfeas will exist purely as flavor and as references/elements within decisions, events, etc.
 
+## Bookmarks
+
+### The Realm
+
+Mnemon - Probably pretty easy. You have the 'Blood of the Scarlet Empress' trait, which grants you a variety of buffs and striking red hair. You have a massive amount of resources at your disposal, including powerful artifacts. You're high Essence, have great stats! Your only real downside is maybe that people don't like you all that much? But you have a lot of Dread, so who cares?
+
+Tepet Fokuf - Basically, ultrahardmode. Zero legitimacy, saddled with the 'mere regent' trait which massively reduces your levies and taxes, controlling only the Realm empire title, the Scarlet Prefecture, and nothing else. The only thing protecting you is the Realm Civil War struggle making declaring war against you prohibitively expensive- at first.
+
 ## Empires
 
 ### The Realm
