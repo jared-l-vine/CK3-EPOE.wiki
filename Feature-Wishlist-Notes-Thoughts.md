@@ -1,0 +1,91 @@
+The following is an informal description of everything I'd like to do with this mod.
+
+# Map
+
+Implement the rest of the map of Creation, one direction at a time. Requires province map, heightmap, etc.
+
+Yushan/the Wyld/the Underworld/Malfeas will exist purely as flavor and as references/elements within decisions, events, etc.
+
+## Empires
+
+### The Realm
+
+The big one. Covers the entirety of the Blessed Isle.
+
+### Prasad
+
+### The Haslanti League
+
+Uncreated title.
+
+### The Hundred Kingdoms
+
+Uncreated title. Not sure if the 'kingdoms' should actually be considered kingdom-tier titles or not.
+
+# Cultures
+
+## 'Shogunate' Heritage
+
+Encompasses the Realm, Lookshy, and many satrapial provinces like Cherak.
+
+Big action item: Get Dynastic names to appear first. Gonna generally need to make a pass on how names are displayed.
+
+### Realm
+
+Needs further breakdown so the Realm isn't culturally homogeneous. EX3 - The Realm suggests a hybrid culture on the western end of the Blessed Isle between the main Realm culture and immigrants from the West.
+
+# Exaltation
+
+Exaltation is, at its core, a set of traits that characters can acquire. For now, focus on Dragon-Blooded.
+
+## Gaining Exaltation
+
+### General
+
+When a character becomes Exalted, give them an Essence Fever modifier for a few years that greatly increases things like prowess and hostile scheme chance, while also increasing their chance of being injured/captured in battle and decreasing scheme secrecy.
+
+Try to make the AI act more erratically while this modifier applies if possible.
+
+### Dragon-Blooded
+
+Characters, when born, get some sort of flag that determines whether or not they'll eventually exalt. Calculate odds based on a character's last few generations of ancestors. Weight the various Aspects accordingly.
+
+If a character is going to Exalt, randomly determine what age they will, between 9 and 20. Trigger an event on the chosen year, but have a chance to trigger early if the character experiences a particularly stressful or traumatic experience (stress break is a good trigger for this)
+
+## Mechanics
+
+Each exaltation trait has an XP track called Essence. Upon gaining the trait, characters have 0 XP and are Essence 1. Characters very gradually accumulate XP year after year, but can accumulate it more quickly by engaging in Exalted-specific events, decisions, interactions, etc.
+
+### Essence
+
+Exalted characters have motes of essence based on the level of their exaltation trait. Motes gradually regenerate over time. (1 per year? Per month? Slowly enough that spending one matters, and minimizes busywork for the player to manage.)
+
+### Charms
+
+A big complicated system I'd really like to implement, probably way too difficult to do right now.
+
+Short version is a custom UI panel that has a few tabs with a few different types of charms the player can learn, with their number of choices largely driven by their Essence. Some are passive and permanently active, granting ongoing modifiers once enabled. Others can be turned on by spending a mote, and remain on for some period of time.
+
+## Events/Interactions/Decisions
+
+Enable 'enough of this' option for things like duels, where you can spend a mote to more or less automatically succeed in a duel against mortals.
+
+# Artifacts
+
+## Materials
+
+Five magical materials, of course. Feathersteel. Chiaroscuro glass.
+
+Maybe going on certain activities can yield unique magical materials?
+
+## Mechanics
+
+Weapons made of the magical materials can only be equipped to a character with motes of essence, and requires the commitment of 1 mote while equipped.
+
+Artifacts can be made through the 'commission an artifact' decision as normal, but only characters with the correct 'artificer' trait can create magical artifacts.
+
+# Buildings
+
+Manses! Restoring a manse and constructing a new one should be a pretty major undertaking.
+
+Realm secondary schools. Not sure how possible it is to send a character to school for a few years.
