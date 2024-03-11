@@ -89,3 +89,25 @@ Artifacts can be made through the 'commission an artifact' decision as normal, b
 Manses! Restoring a manse and constructing a new one should be a pretty major undertaking.
 
 Realm secondary schools. Not sure how possible it is to send a character to school for a few years.
+
+# Struggles
+
+## The Realm Civil War
+
+Big Struggle. All characters within the Blessed Isle of the Realm culture are considered 'involved'. All non-Realm characters in the Blessed Isle are considered 'interlopers'.
+
+### Maneuvering Phase
+
+Dynasties focus on building up their power. Improves marriage acceptance, more or less forbids declaring war against other involved characters, improves county development, etc.
+
+### Fracturing Phase
+
+Dynasties begin open hostilities with each other. Decreases the cost of declaring war and breaking truces.
+
+### Ending: Claim the Scarlet Throne
+
+Merely holding the Realm's empire title is insufficient. The current holder will have substantially reduced taxes and levies thanks to the 'mere regent' modifier. But a character with some combination of sufficient territory, prestige, piety, renown, and/or legitimacy who holds the title (and the Scarlet Prefecture title) can be recognized as true successor to the Scarlet Empress.
+
+### Ending: Shatter the Realm
+
+If, during the Fracturing phase, enough hostile action takes place, a special 'shattering' ending occurs. The Realm empire title is destroyed, county development and control drops across the entire Blessed Isle.
